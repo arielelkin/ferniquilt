@@ -1,6 +1,6 @@
 # Ferniquilt The Aperiodic Tiler
 
-Live demo: https://ferniquilt.netlify.app/
+Live demo: https://ferniquilt.arivibes.com/
 
 A small client-side app that builds and visualizes cut-and-project (dual multigrid) tilings in 2D. All logic runs in the browser.
 
